@@ -42,6 +42,11 @@ const userSchema = new mongoose.Schema(
       },
     },
 
+    password: {
+      type: String,
+      required: true,
+    },
+
     friends: {
       type: [mongoose.Types.ObjectId],
       ref: "user",
